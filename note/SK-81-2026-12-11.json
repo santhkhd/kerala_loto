@@ -1,0 +1,76 @@
+{
+  "lottery_name": "SUVARNA KERALAM",
+  "draw_number": "81",
+  "draw_date": "2026-12-11",
+  "venue": "GORKY BHAVAN NEAR BAKERY JUNCTION THIRUVANANTHAPURAM",
+  "prizes": {
+    "consolation_prize": {
+      "amount": 5000,
+      "label": "Consolation Prize",
+      "winners": []
+    },
+    "2nd_prize": {
+      "amount": 2500000,
+      "label": "2nd Prize",
+      "winners": []
+    },
+    "3rd_prize": {
+      "amount": 500000,
+      "label": "3rd Prize",
+      "winners": []
+    },
+    "4th_prize": {
+      "amount": 5000,
+      "label": "4th Prize",
+      "winners": []
+    },
+    "5th_prize": {
+      "amount": 2000,
+      "label": "5th Prize",
+      "winners": []
+    },
+    "6th_prize": {
+      "amount": 1000,
+      "label": "6th Prize",
+      "winners": []
+    },
+    "7th_prize": {
+      "amount": 500,
+      "label": "7th Prize",
+      "winners": []
+    },
+    "8th_prize": {
+      "amount": 200,
+      "label": "8th Prize",
+      "winners": []
+    },
+    "9th_prize": {
+      "amount": 100,
+      "label": "9th Prize",
+      "winners": [
+        "‌27",
+        "95",
+        "14",
+        "68",
+        "43",
+        "81",
+        "6",
+        "59",
+        "10",
+        "32",
+        "74",
+        "18",
+        "90",
+        "51",
+        "7",
+        "66",
+        "38",
+        "85",
+        "22",
+        "60‌"
+      ]
+    }
+  },
+  "draw_code": "SK-81",
+  "downloadLink": ""
+}
