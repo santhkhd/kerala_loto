@@ -1,7 +1,7 @@
 {
-  "lottery_name": "SAMRUDHI",
-  "draw_number": "85",
-  "draw_date": "2026-12-13",
+  "lottery_name": "STHREE SAKTHI",
+  "draw_number": "550",
+  "draw_date": "2026-12-15",
   "venue": "GORKY BHAVAN NEAR BAKERY JUNCTION THIRUVANANTHAPURAM",
   "prizes": {
     "consolation_prize": {
@@ -50,6 +50,6 @@
       "winners": []
     }
   },
-  "draw_code": "SM-85",
+  "draw_code": "SS-550",
   "downloadLink": ""
 }
