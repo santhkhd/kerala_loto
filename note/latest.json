@@ -1,7 +1,7 @@
 {
-  "lottery_name": "STHREE SAKTHI",
-  "draw_number": "550",
-  "draw_date": "2026-12-15",
+  "lottery_name": "DHANALEKSHMI",
+  "draw_number": "82",
+  "draw_date": "2026-12-16",
   "venue": "GORKY BHAVAN NEAR BAKERY JUNCTION THIRUVANANTHAPURAM",
   "prizes": {
     "consolation_prize": {
@@ -50,6 +50,6 @@
       "winners": []
     }
   },
-  "draw_code": "SS-550",
+  "draw_code": "DL-82",
   "downloadLink": ""
 }
