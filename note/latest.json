@@ -71,7 +71,14 @@
     "5th_prize": {
       "amount": 2000,
       "label": "5th Prize",
-      "winners": []
+      "winners": [
+        "0668",
+        "3317",
+        "6583",
+        "6847",
+        "7241",
+        "8471"
+      ]
     },
     "6th_prize": {
       "amount": 1000,
