@@ -4,25 +4,69 @@
   "draw_date": "2027-01-02",
   "venue": "GORKY BHAVAN NEAR BAKERY JUNCTION THIRUVANANTHAPURAM",
   "prizes": {
+    "1st_prize": {
+      "amount": 10000000,
+      "label": "1st Prize",
+      "winners": [
+        "KM 680959"
+      ]
+    },
     "consolation_prize": {
       "amount": 5000,
       "label": "Consolation Prize",
-      "winners": []
+      "winners": [
+        "KA 680959",
+        "KB 680959",
+        "KC 680959",
+        "KD 680959",
+        "KE 680959",
+        "KF 680959",
+        "KG 680959",
+        "KH 680959",
+        "KJ 680959",
+        "KK 680959",
+        "KL 680959",
+        "KM 680959"
+      ]
     },
     "2nd_prize": {
       "amount": 2500000,
       "label": "2nd Prize",
-      "winners": []
+      "winners": [
+        "KF 259867"
+      ]
     },
     "3rd_prize": {
       "amount": 500000,
       "label": "3rd Prize",
-      "winners": []
+      "winners": [
+        "KK 856735"
+      ]
     },
     "4th_prize": {
       "amount": 5000,
       "label": "4th Prize",
-      "winners": []
+      "winners": [
+        "0150",
+        "0400",
+        "1271",
+        "3960",
+        "4254",
+        "4586",
+        "4658",
+        "4671",
+        "5510",
+        "5738",
+        "6578",
+        "7149",
+        "7189",
+        "7546",
+        "8103",
+        "8651",
+        "9538",
+        "9600",
+        "9949"
+      ]
     },
     "5th_prize": {
       "amount": 2000,
